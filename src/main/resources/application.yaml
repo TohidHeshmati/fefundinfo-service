@@ -1,5 +1,5 @@
-#spring.application.name=fefundinfo
 spring:
   application:
     name: fundinfo
-
+server:
+  port: 8080
