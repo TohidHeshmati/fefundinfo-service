@@ -1,0 +1,5 @@
+#spring.application.name=fefundinfo
+spring:
+  application:
+    name: fundinfo
+
